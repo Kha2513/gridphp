@@ -1,0 +1,20 @@
+{
+    "name": "kha2513/gridphp",
+    "description": "gridPHP",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Kha2513\\Gridphp\\": "src/grid/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Kha2513",
+            "email": "kha2513-@outlook.com"
+        }
+    ],
+    "minimum-stability": "stable",
+    "require": {
+    "php": ">=8.6"
+  }
+}
